@@ -489,6 +489,23 @@
       </div>
       <div class="row pt-5 mt-3 justify-content-center">
 
+      <div class="col-xl-3 col-md-6 col-lg-4 mb-3 card-item">
+          <a href="generation-GIF-exchange.html">
+            <div class="project_detailss">
+              <img src="assets/img/GIF-saket/5.png" alt="" class="w-100">
+
+              <div class="ptojecttitle">
+                <div class="datebx">
+                  <h2>6th November 2026</h2>
+                </div>
+                <a href="generation-GIF-exchange.html">
+                  <p>Generation India Foundation Leadership Exchange Program </p>
+                </a>
+              </div>
+            </div>
+          </a>
+        </div>
+
        <div class="col-xl-3 col-md-6 col-lg-4 mb-3 card-item">
           <a href="VDHM-JLN-Stadium.html">
             <div class="project_detailss">
@@ -541,7 +558,7 @@
           </a>
          </div>
 
-       <div class="col-xl-3 col-md-6 col-lg-4 mb-3 card-item">
+       <!-- <div class="col-xl-3 col-md-6 col-lg-4 mb-3 card-item">
           <a href="anemia-mukat-bharat.html">
             <div class="project_detailss">
               <img src="assets/img/Anemia-Mukat/14.JPG" alt="" class="w-100">
@@ -556,7 +573,10 @@
               </div>
             </div>
           </a>
-         </div>
+         </div> -->
+
+
+         
 
         <!-- <div class="col-xl-3 col-md-6 col-lg-4 mb-3 card-item">
           <a href="anemia-abhiyaan.html">
@@ -573,24 +593,10 @@
               </div>
             </div>
           </a>
-         </div> -->
+        </div> -->
+         
 
-       <!-- <div class="col-xl-3 col-md-6 col-lg-4 mb-3 card-item">
-          <a href="anemia-mukat.html">
-            <div class="project_detailss">
-              <img src="assets/img/Anemia/img2.png" alt="" class="w-100">
-
-              <div class="ptojecttitle">
-                <div class="datebx">
-                  <h2>10 September 2026</h2>
-                </div>
-                <a href="anemia-mukat.html">
-                  <p>Anemia Mukt Bharat Abhiyaan, Delhi</p>
-                </a>
-              </div>
-            </div>
-          </a>
-         </div> -->
+     
 
       </div>
 
